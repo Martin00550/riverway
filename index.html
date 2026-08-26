@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="description" content="Riverway Renovations LLC — professional home remodeling, bathroom renovations, flooring, drywall repair, deck staining & handyman services in Greenwood, Van Buren, Fort Smith & the River Valley. Licensed & insured. Free estimates."/>
+  <meta name="keywords" content="remodeling, home renovation, bathroom remodel, flooring, luxury vinyl plank, drywall repair, deck staining, handyman, Greenwood AR, Van Buren AR, Fort Smith AR, River Valley"/>
+  <meta name="author" content="Riverway Renovations LLC"/>
+  <meta name="robots" content="index, follow"/>
+  <link rel="canonical" href="/"/>
+  <meta property="og:title" content="Riverway Renovations LLC | Home Remodeling & Renovation"/>
+  <meta property="og:description" content="Licensed, insured, and ready to serve the River Valley and surrounding areas. Bathroom remodels, flooring, drywall, decks & more. Schedule a free estimate today."/>
+  <meta property="og:image" content="images/heroo.webp"/>
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:title" content="Riverway Renovations LLC | Home Remodeling & Renovation"/>
+  <meta name="twitter:description" content="Licensed & insured home remodeling serving the River Valley. Bathroom remodels, flooring, drywall, decks & more. Free estimates."/>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#128736;</text></svg>"/>
+  <link rel="preload" as="image" href="images/heroo.webp"/>
+  <noscript><style>.fade-in,.fade-in-left,.fade-in-right,.scale-in{opacity:1!important;transform:none!important}</style></noscript>
+  <title>Riverway Renovations LLC | Home Remodeling & Renovation</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <link href="https://fonts.googleapis.com" rel="preconnect"/>
+  <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;700&display=swap" rel="stylesheet"/>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "Riverway Renovations LLC",
+    "description": "Licensed and insured home remodeling company serving the River Valley. Specializing in bathroom remodels, flooring, drywall, deck staining, and handyman services.",
+    "url": "https://www.facebook.com/riverwayreno/",
+    "telephone": "+17609209422",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Greenwood",
+      "addressRegion": "AR",
+      "addressCountry": "US"
+    },
+    "areaServed": [
+      "Greenwood, AR", "Van Buren, AR", "Fort Smith, AR", "River Valley, AR"
+    ]
+  }
+  </script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'brand-beige': '#f0f7fa',
+            'brand-dark': '#03496D',
+            'brand-accent': '#25ACE5',
+            'brand-warm': '#02638C',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'serif'],
+            sans: ['Inter', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    html { scroll-behavior: smooth; }
+
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .fade-in-left {
+      opacity: 0;
+      transform: translateX(-30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in-left.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .fade-in-right {
+      opacity: 0;
+      transform: translateX(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in-right.visible {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .scale-in {
+      opacity: 0;
+      transform: scale(0.9);
+      transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+    }
+    .scale-in.visible {
+      opacity: 1;
+      transform: scale(1);
+    }
+
+    .hover-lift:hover {
+      transform: translateY(-5px);
+    }
+
+    .stagger-1 { transition-delay: 0.1s; }
+    .stagger-2 { transition-delay: 0.2s; }
+    .stagger-3 { transition-delay: 0.3s; }
+    .stagger-4 { transition-delay: 0.4s; }
+
+    #gallery img {
+      filter: contrast(1.03) brightness(1.01);
+      transform: translateZ(0);
+      backface-visibility: hidden;
+      cursor: zoom-in;
+    }
+
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.95);
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity 0.3s ease, visibility 0.3s ease;
+    }
+    .lightbox.active {
+      opacity: 1;
+      visibility: visible;
+    }
+    .lightbox img {
+      max-width: 90vw;
+      max-height: 90vh;
+      object-fit: contain;
+      border-radius: 4px;
+      box-shadow: 0 0 40px rgba(0,0,0,0.5);
+    }
+    .lightbox-close {
+      position: absolute;
+      top: 20px;
+      right: 20px;
+      color: white;
+      font-size: 40px;
+      cursor: pointer;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(255,255,255,0.1);
+      border-radius: 50%;
+      transition: background 0.2s;
+    }
+    .lightbox-close:hover {
+      background: rgba(255,255,255,0.2);
+    }
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      color: white;
+      font-size: 48px;
+      cursor: pointer;
+      padding: 20px;
+      background: rgba(255,255,255,0.1);
+      border-radius: 8px;
+      transition: background 0.2s;
+      user-select: none;
+    }
+    .lightbox-nav:hover {
+      background: rgba(255,255,255,0.2);
+    }
+    .lightbox-prev { left: 20px; }
+    .lightbox-next { right: 20px; }
+
+    
+
+    .mobile-menu {
+      transform: translateX(100%);
+      transition: transform 0.3s ease;
+    }
+    .mobile-menu.open {
+      transform: translateX(0);
+    }
+    .menu-btn { cursor: pointer; }
+
+    .dark-section {
+      background-color: #03496D;
+      background-image:
+        radial-gradient(circle at 15% 20%, rgba(37,172,229,0.10), transparent 45%),
+        radial-gradient(circle at 85% 80%, rgba(37,172,229,0.06), transparent 50%),
+        linear-gradient(180deg, #043e5c 0%, #022b41 100%);
+    }
+
+    .accent-border::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: #25ACE5;
+      border-radius: 2px;
+    }
+  </style>
+  <style>
+    /* ===== Premium tokens ===== */
+    :root { --ease-premium: cubic-bezier(0.16, 1, 0.3, 1); }
+
+    /* ===== Scroll progress bar ===== */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 3px;
+      background: linear-gradient(90deg, #25ACE5, #03496D);
+      transform: scaleX(0);
+      transform-origin: 0 50%;
+      z-index: 70;
+      pointer-events: none;
+    }
+
+    /* ===== Hero entrance ===== */
+    .ha {
+      opacity: 0;
+      transform: translateY(26px);
+      animation: heroUp 0.9s var(--ease-premium) forwards;
+    }
+    .ha-1 { animation-delay: 0.05s; }
+    .ha-2 { animation-delay: 0.15s; }
+    .ha-3 { animation-delay: 0.3s; }
+    .ha-4 { animation-delay: 0.42s; }
+    .ha-5 { animation-delay: 0.55s; }
+    @keyframes heroUp { to { opacity: 1; transform: translateY(0); } }
+
+    .hero-zoom { transform: scale(1.08); animation: heroZoom 2.2s var(--ease-premium) forwards; }
+    @keyframes heroZoom { to { transform: scale(1); } }
+
+    /* ===== Mobile menu ===== */
+    .mobile-menu {
+      transition: transform 0.45s var(--ease-premium);
+      box-shadow: -20px 0 60px rgba(0, 0, 0, 0.25);
+    }
+    .mobile-menu.open { transform: translateX(0); }
+    .menu-overlay { opacity: 0; pointer-events: none; transition: opacity 0.35s ease; }
+    .menu-overlay.show { opacity: 1; pointer-events: auto; }
+    .mm-item {
+      opacity: 0;
+      transform: translateX(28px);
+      transition: opacity 0.35s ease, transform 0.45s var(--ease-premium);
+    }
+    .mobile-menu.open .mm-item { opacity: 1; transform: translateX(0); }
+    .mobile-menu.open .mm-item:nth-child(1) { transition-delay: 0.1s; }
+    .mobile-menu.open .mm-item:nth-child(2) { transition-delay: 0.16s; }
+    .mobile-menu.open .mm-item:nth-child(3) { transition-delay: 0.22s; }
+    .mobile-menu.open .mm-item:nth-child(4) { transition-delay: 0.28s; }
+    .mobile-menu.open .mm-item:nth-child(5) { transition-delay: 0.34s; }
+
+    /* ===== Touch ripple ===== */
+    .ripple-host { position: relative; overflow: hidden; }
+    .ripple-ink {
+      position: absolute;
+      border-radius: 9999px;
+      background: rgba(100, 100, 100, 0.3);
+      background: color-mix(in srgb, currentColor 30%, transparent);
+      transform: scale(0);
+      animation: rippleGo 0.55s ease-out forwards;
+      pointer-events: none;
+    }
+    @keyframes rippleGo { to { transform: scale(2.6); opacity: 0; } }
+
+    /* ===== Lightbox pop ===== */
+    .lightbox.active img { animation: lbPop 0.4s var(--ease-premium); }
+    @keyframes lbPop { from { opacity: 0; transform: scale(0.92) translateY(10px); } to { opacity: 1; transform: none; } }
+
+    @media (max-width: 767px) {
+      header { -webkit-backdrop-filter: none; backdrop-filter: none; }
+      .fade-in, .fade-in-left, .fade-in-right, .scale-in {
+        transition-duration: 0.65s;
+        transition-timing-function: var(--ease-premium);
+      }
+      .fade-in { transform: translateY(20px); }
+      .fade-in-left { transform: translateX(-18px); }
+      .fade-in-right { transform: translateX(18px); }
+      .scale-in { transform: scale(0.94); }
+      .stagger-1 { transition-delay: 0.06s; }
+      .stagger-2 { transition-delay: 0.12s; }
+      .stagger-3 { transition-delay: 0.18s; }
+      .stagger-4 { transition-delay: 0.24s; }
+      .hero-zoom { animation-duration: 1.6s; }
+      .lightbox-nav { font-size: 32px; padding: 12px; }
+      .lightbox-close { width: 40px; height: 40px; font-size: 32px; }
+    }
+    @media (hover: none) and (pointer: coarse) {
+      a, button { -webkit-tap-highlight-color: transparent; }
+      #hero a:active, #services a:active, #contact a:active,
+      header a:active, .mobile-menu a:active { transform: scale(0.97); }
+      #gallery .group:active img { transform: scale(1.04); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .ha, .hero-zoom { animation: none; opacity: 1; transform: none; }
+      .fade-in, .fade-in-left, .fade-in-right, .scale-in {
+        opacity: 1 !important; transform: none !important; transition: none !important;
+      }
+      .mm-item { opacity: 1; transform: none; transition: none; }
+      .lightbox.active img { animation: none; }
+      .scroll-progress { display: none; }
+      .ripple-ink { display: none; }
+    }
+  </style>
+</head>
+<body class="bg-brand-beige text-brand-dark font-sans selection:bg-brand-accent selection:text-white pt-16 md:pt-[4.5rem]">
+  <a href="#about" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[60] focus:px-4 focus:py-2 focus:bg-brand-dark focus:text-white focus:rounded">Skip to content</a>
+  <div class="scroll-progress" id="scroll-progress" aria-hidden="true"></div>
+
+  <header class="fixed top-0 w-full z-50 bg-brand-beige/90 backdrop-blur-md border-b border-black/5">
+    <nav aria-label="Main navigation" class="container mx-auto px-6 py-3 md:py-4">
+      <div class="max-w-6xl mx-auto flex items-center justify-between">
+        <a class="flex items-center gap-2" href="#"><img alt="Riverway Renovations LLC" class="h-[32px] md:h-[40px] w-auto" src="images/logo.webp"/></a>
+        <div class="hidden md:flex items-center gap-6 text-sm font-medium">
+          <a class="hover:text-brand-accent transition-colors" href="#about">About</a>
+          <a class="hover:text-brand-accent transition-colors" href="#services">Services</a>
+          <a class="hover:text-brand-accent transition-colors" href="#gallery">Gallery</a>
+          <a class="px-5 py-2 bg-brand-dark text-white text-sm font-bold uppercase tracking-wider hover:bg-brand-accent transition-all" href="tel:+17609209422">Call (760) 920-9422</a>
+          <a class="px-5 py-2 border border-white/20 text-white text-sm font-bold uppercase tracking-wider hover:bg-brand-accent transition-all" href="https://www.facebook.com/riverwayreno/" target="_blank" rel="noopener noreferrer">Facebook</a>
+        </div>
+        <div class="flex md:hidden items-center gap-3">
+          <a class="px-4 py-2 bg-brand-dark text-white text-xs font-bold uppercase tracking-wider hover:bg-brand-accent transition-all" href="tel:+17609209422">Call</a>
+          <button class="menu-btn w-10 h-10 flex items-center justify-center" onclick="toggleMenu()" aria-label="Toggle menu">
+            <svg class="w-6 h-6 text-brand-dark" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
+          </button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div class="mobile-menu fixed top-0 right-0 w-64 h-full bg-brand-dark z-[60] p-8 md:hidden">
+    <div class="flex justify-end mb-8">
+      <button class="text-white text-3xl" onclick="toggleMenu()">&times;</button>
+    </div>
+    <div class="flex flex-col gap-6 text-lg menu-links">
+      <a class="mm-item text-white hover:text-brand-accent transition-colors" href="#about" onclick="toggleMenu()">About</a>
+      <a class="mm-item text-white hover:text-brand-accent transition-colors" href="#services" onclick="toggleMenu()">Services</a>
+      <a class="mm-item text-white hover:text-brand-accent transition-colors" href="#gallery" onclick="toggleMenu()">Gallery</a>
+      <a class="mm-item mt-4 px-5 py-3 bg-brand-accent text-white text-sm font-bold uppercase tracking-wider text-center" href="tel:+17609209422" onclick="toggleMenu()">Call (760) 920-9422</a>
+      <a class="mm-item mt-2 px-5 py-3 border border-white/20 text-white text-sm font-bold uppercase tracking-wider text-center" href="https://www.facebook.com/riverwayreno/" target="_blank" rel="noopener noreferrer" onclick="toggleMenu()">Facebook</a>
+    </div>
+  </div>
+
+  <section class="relative h-[80vh] md:h-[92vh] min-h-[420px] md:min-h-[650px] flex items-center justify-center text-center px-5 md:px-6 overflow-hidden" id="hero">
+    <div class="absolute inset-0 z-0">
+      <img alt="Riverway Renovations LLC home transformation" class="w-full h-full object-cover object-center brightness-[0.4] hero-zoom" src="images/heroo.webp" fetchpriority="high"/>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-b from-black/80 via-black/30 to-black/80"></div>
+    <div class="relative z-10 max-w-4xl mx-auto px-2">
+      <div class="ha ha-1 inline-flex items-center gap-3 mb-6">
+        <span class="w-8 h-px bg-brand-accent/60"></span>
+        <span class="text-brand-accent text-[10px] md:text-sm font-medium uppercase tracking-[0.25em]">Greenwood · Van Buren · Fort Smith</span>
+        <span class="w-8 h-px bg-brand-accent/60"></span>
+      </div>
+      <h1 class="ha ha-2 text-[2.25rem] leading-[1.15] sm:text-5xl md:text-7xl font-serif text-white mb-5 drop-shadow-xl tracking-tight">Trusted Remodeling.<br/><span class="text-brand-accent">Built to Last.</span></h1>
+      <div class="ha ha-3 w-14 h-[2px] bg-white/30 mx-auto mb-6 rounded-full"></div>
+      <p class="ha ha-4 text-white/65 text-sm md:text-base max-w-2xl mx-auto mb-10 leading-relaxed font-light tracking-wide">Licensed, insured, and ready to serve the River Valley and surrounding areas.<br/>Bathroom remodels · Flooring · Drywall · Decks · &amp; More</p>
+      <div class="ha ha-5 flex flex-wrap items-center justify-center gap-3">
+        <a class="inline-block px-8 py-3.5 bg-brand-accent text-white text-sm font-bold uppercase tracking-wider transition-all duration-300 shadow-xl shadow-brand-accent/20 active:scale-95" href="tel:+17609209422">Call (760) 920-9422</a>
+          <a class="inline-block px-8 py-3.5 border border-white/30 text-white text-sm font-bold uppercase tracking-wider transition-all duration-300 active:scale-95" href="https://www.facebook.com/riverwayreno/" target="_blank" rel="noopener noreferrer">Message on Facebook</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="py-14 md:py-20">
+    <div class="container mx-auto px-5 md:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-12 items-center">
+          <div class="fade-in-left">
+            <div class="relative w-full aspect-[4/3] overflow-hidden rounded-lg shadow-lg select-none group" id="before-after-slider">
+              <img src="images/afteer.webp" alt="After Remodel" class="absolute inset-0 w-full h-full object-cover pointer-events-none" />
+              <span class="absolute top-4 right-4 bg-brand-accent/90 text-white text-xs font-bold uppercase px-3 py-1 rounded backdrop-blur-sm tracking-wider pointer-events-none transition-opacity duration-200" id="after-badge">After</span>
+
+              <img src="images/beforee.webp" alt="Before Remodel" class="absolute inset-0 w-full h-full object-cover pointer-events-none" id="before-image" style="clip-path: polygon(0 0, 50% 0, 50% 100%, 0 100%);" />
+              <span class="absolute top-4 left-4 bg-brand-dark/80 text-white text-xs font-bold uppercase px-3 py-1 rounded backdrop-blur-sm tracking-wider pointer-events-none transition-opacity duration-200" id="before-badge">Before</span>
+
+              <div class="absolute inset-y-0 pointer-events-none z-10" id="slider-line" style="left: 50%;">
+                <div class="absolute inset-y-0 w-0.5 bg-white/80 shadow-md"></div>
+                <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-10 h-10 bg-white border-2 border-brand-accent rounded-full flex items-center justify-center shadow-lg cursor-ew-resize text-brand-dark group-hover:scale-110 transition-transform duration-300">
+                  <svg class="w-5 h-5 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8 9l-4 3 4 3m8-6l4 3-4 3"/></svg>
+                </div>
+              </div>
+
+              <input type="range" min="0" max="100" value="50" class="absolute inset-0 w-full h-full opacity-0 cursor-ew-resize z-20" id="slider-input" aria-label="Before and after slider" />
+            </div>
+          </div>
+          <div class="space-y-5 fade-in-right">
+            <h3 class="text-[10px] uppercase tracking-[0.25em] text-brand-accent font-bold">About Us</h3>
+            <h2 class="text-[1.75rem] md:text-4xl font-serif leading-tight">Riverway Renovations LLC</h2>
+            <p class="text-neutral-500 leading-relaxed text-sm md:text-base">Based in the River Valley, Riverway Renovations LLC is your trusted team for home remodeling, repairs, and renovations. We specialize in bathroom transformations, luxury vinyl plank flooring, drywall repair, deck staining, and more. Licensed and insured — every project treated like it matters.</p>
+            <p class="text-neutral-500 leading-relaxed text-sm md:text-base">Thinking about updating your home? From bathroom makeovers and new flooring to ceiling repairs and fence work, we deliver quality craftsmanship with attention to detail.</p>
+            <div class="flex flex-col gap-3 pt-2">
+              <div class="flex items-center gap-3">
+                <div class="w-1.5 h-1.5 bg-brand-accent rounded-full shrink-0"></div>
+                <span class="text-sm text-neutral-500">Serving Greenwood, Van Buren, Fort Smith &amp; the River Valley</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-1.5 h-1.5 bg-brand-accent rounded-full shrink-0"></div>
+                <span class="text-sm text-neutral-500">Licensed, insured, and ready to serve you</span>
+              </div>
+              <div class="flex items-center gap-3">
+                <div class="w-1.5 h-1.5 bg-brand-accent rounded-full shrink-0"></div>
+                <span class="text-sm text-neutral-500">Call (760) 920-9422 for a free estimate</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="relative py-14 md:py-24 dark-section overflow-hidden">
+    <div class="absolute inset-0 overflow-hidden pointer-events-none">
+      <div class="absolute top-0 left-1/4 w-96 h-96 bg-brand-accent/[0.07] rounded-full blur-3xl"></div>
+      <div class="absolute bottom-0 right-1/4 w-80 h-80 bg-brand-accent/[0.05] rounded-full blur-3xl"></div>
+    </div>
+    <div class="container mx-auto px-5 md:px-6 relative">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-12 md:mb-16 fade-in">
+          <div class="inline-flex items-center gap-3 mb-4">
+            <span class="w-6 h-px bg-brand-accent/50"></span>
+            <h3 class="text-[10px] uppercase tracking-[0.3em] text-brand-accent font-bold">Our Services</h3>
+            <span class="w-6 h-px bg-brand-accent/50"></span>
+          </div>
+          <h2 class="text-[1.75rem] md:text-4xl font-serif mt-2 text-white">Craftsmanship in Every Detail</h2>
+          <p class="text-neutral-400 mt-4 max-w-xl mx-auto text-sm md:text-base leading-relaxed">From bathroom transformations to deck restorations — quality work, honest pricing, built to last.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-3 md:gap-5" id="services-container">
+          <div class="group fade-in stagger-1 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M12 3v4m0 4v4m0 4v3M5 21h14M7 21v-4a4 4 0 014-4h2a4 4 0 014 4v4"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Bathroom Remodels</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Shower surrounds, tub inserts, and full transformations</p>
+          </div>
+          <div class="group fade-in stagger-2 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 6h16M4 12h16M4 18h16"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Luxury Vinyl Flooring</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Beautiful LVP that's clean, modern, and built to last</p>
+          </div>
+          <div class="group fade-in stagger-3 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 5a1 1 0 011-1h14a1 1 0 011 1v2a1 1 0 01-1 1H5a1 1 0 01-1-1V5zM4 13a1 1 0 011-1h6a1 1 0 011 1v6a1 1 0 01-1 1H5a1 1 0 01-1-1v-6zM16 13a1 1 0 011-1h2a1 1 0 011 1v6a1 1 0 01-1 1h-2a1 1 0 01-1-1v-6z"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Drywall Repair</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Seamless texture matching, prime &amp; paint like it never happened</p>
+          </div>
+          <div class="group fade-in stagger-4 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Deck Staining</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Wash, restain, and protect for summer-ready outdoor living</p>
+          </div>
+          <div class="group fade-in stagger-1 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Painting</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Interior &amp; exterior paint for a fresh new look</p>
+          </div>
+          <div class="group fade-in stagger-2 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Trim &amp; Finishes</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Clean PVC trim, baseboards, and seamless detail work</p>
+          </div>
+          <div class="group fade-in stagger-3 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M4 8V4m0 0h4M4 4l5 5m11-1V4m0 0h-4m4 0l-5 5M4 16v4m0 0h4m-4 0l5-5m11 5l-5-5m5 5v-4m0 4h-4"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Fence Repair</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Rotted post replacement and reinforcement</p>
+          </div>
+          <div class="group fade-in stagger-4 relative bg-gradient-to-b from-white/[0.07] to-white/[0.02] backdrop-blur-md border border-white/[0.08] rounded-2xl p-4 md:p-6 flex flex-col items-center text-center active:scale-[0.98] transition-all duration-300 hover:border-brand-accent/40 hover:bg-white/[0.09] hover:shadow-xl hover:shadow-brand-accent/10 overflow-hidden">
+            <div class="absolute inset-x-6 top-0 h-px bg-gradient-to-r from-transparent via-brand-accent/70 to-transparent scale-x-0 group-hover:scale-x-100 transition-transform duration-700 ease-out"></div>
+            <div class="absolute -top-10 -right-10 w-24 h-24 bg-brand-accent/10 rounded-full blur-2xl opacity-0 group-hover:opacity-100 transition-opacity duration-700"></div>
+            <div class="w-14 h-14 mb-4 bg-gradient-to-br from-brand-accent/25 to-brand-dark rounded-2xl flex items-center justify-center shrink-0 ring-1 ring-brand-accent/25 group-hover:ring-brand-accent/50 group-hover:scale-110 transition-all duration-300">
+              <svg class="w-7 h-7 text-brand-accent" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z"/></svg>
+            </div>
+            <h3 class="text-sm md:text-base font-serif mb-1.5 leading-snug text-white group-hover:text-brand-accent transition-colors duration-300">Handyman Services</h3>
+            <p class="text-xs text-neutral-400 leading-relaxed">Quality home repairs and remodeling with attention to detail</p>
+          </div>
+        </div>
+        <div class="text-center mt-12 md:mt-14 fade-in">
+          <p class="text-neutral-400 text-sm mb-5">Free estimates · Licensed &amp; insured · Serving the River Valley</p>
+          <a class="inline-block px-9 py-3.5 bg-brand-accent text-white text-sm font-bold uppercase tracking-wider transition-all duration-300 rounded-xl shadow-lg shadow-brand-accent/30 active:scale-95" href="tel:+17609209422">Call for a Free Estimate</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="gallery" class="py-14 md:py-20 bg-brand-beige">
+    <div class="container mx-auto px-5 md:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center mb-10 md:mb-12 fade-in">
+          <h3 class="text-[10px] uppercase tracking-[0.25em] text-brand-accent font-bold">Gallery</h3>
+          <h2 class="text-[1.75rem] md:text-4xl font-serif mt-2">Our Work</h2>
+          <p class="text-gray-500 mt-3 max-w-xl mx-auto text-sm md:text-base">Recent transformations from our River Valley projects.</p>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-2 md:gap-4" id="gallery-container">
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(0)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/484518563_122161908650517541_1989731047840403086_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(1)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/497955861_122173623530517541_7310577229702322175_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(2)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/497667664_122173623440517541_899424470523941440_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(3)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/512191276_122179714286517541_3346486011739906243_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(4)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/506587085_122178068852517541_8847601492030341797_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(5)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/517474291_122183330288517541_5762666779811058097_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(6)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/518174055_122183330348517541_4428699353699268012_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(7)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/517323995_122183330342517541_3327303678992938219_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(8)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/517433133_122183330378517541_8723217847570184361_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(9)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/516987748_122183330420517541_2909152158916848454_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(10)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/526186782_122186384354517541_2194309253300721144_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(11)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/526907154_122186384402517541_4161804909630152287_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(12)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/525805658_122186384462517541_4979726051707809381_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(13)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/533052666_122188280132517541_5305133078080957324_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(14)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/581798871_122201070302517541_5615136332289330642_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(15)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/656241775_122217182780517541_8114855467893400404_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(16)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/634006672_122212904744517541_4573158646134356643_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(17)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/727125179_122227020356517541_5248088356875857161_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(18)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/heroo.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(19)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/725227008_122227020410517541_8952593959727082309_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(20)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/741021781_122229932474517541_1512122714078304922_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-1" onclick="openLightbox(21)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/762677030_122231376026517541_2535491784193691441_n.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-2" onclick="openLightbox(22)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/afteer.webp" loading="lazy"/>
+          </div>
+          <div class="group cursor-pointer fade-in scale-in stagger-3" onclick="openLightbox(23)">
+            <img alt="Riverway Renovations - project" class="w-full h-40 md:h-52 lg:h-56 object-cover rounded-lg group-hover:scale-105 transition-transform duration-500" src="images/dumbassingallery.webp" loading="lazy"/>
+          </div>
+        </div>
+        <div class="text-center mt-10 fade-in">
+          <a href="https://www.facebook.com/riverwayreno/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-6 py-3 bg-brand-dark text-white text-sm font-bold uppercase tracking-wider hover:bg-brand-accent transition-all duration-300 rounded-xl active:scale-95">
+            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            More on Facebook
+          </a>
+          <p class="text-xs text-gray-400 mt-2">Call (760) 920-9422 for a free estimate</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-14 md:py-20">
+    <div class="container mx-auto px-5 md:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="bg-brand-accent rounded-2xl p-7 md:p-12 relative overflow-hidden">
+          <div class="absolute right-0 top-0 opacity-5">
+            <svg height="300" viewBox="0 0 100 100" width="300" aria-hidden="true"><circle cx="50" cy="50" fill="white" r="50"></circle></svg>
+          </div>
+          <div class="relative z-10 grid grid-cols-1 lg:grid-cols-2 gap-10 md:gap-12 items-center">
+            <div class="text-white">
+              <h2 class="text-[1.75rem] md:text-4xl font-serif mb-4 leading-tight">Ready to Transform Your Home?</h2>
+              <p class="text-white/80 mb-8 text-sm md:text-base leading-relaxed">Licensed, insured, and ready to serve the River Valley and surrounding areas. Call now or message us on Facebook to schedule a free estimate.</p>
+              <div class="flex flex-wrap gap-3">
+                <a class="inline-block px-7 py-3 bg-white text-brand-dark text-sm font-bold uppercase tracking-wider transition-all duration-300 rounded-xl active:scale-95" href="tel:+17609209422">Call (760) 920-9422</a>
+                <a class="inline-block px-7 py-3 border-2 border-white/30 text-white text-sm font-bold uppercase tracking-wider transition-all duration-300 rounded-xl active:scale-95" href="https://www.facebook.com/riverwayreno/" target="_blank" rel="noopener noreferrer">Message on Facebook</a>
+              </div>
+            </div>
+            <div class="bg-white/95 backdrop-blur-sm rounded-xl p-6 md:p-7 shadow-xl">
+              <h3 class="text-lg font-serif mb-5 text-brand-dark">Why Choose Riverway</h3>
+              <div class="space-y-4 text-sm text-neutral-500">
+                <p><strong class="text-brand-dark">Licensed & insured.</strong> Trustworthy, honest work — every project treated like it matters.</p>
+                <p><strong class="text-brand-dark">Bathrooms · Flooring · Drywall · Decks.</strong> From shower surrounds to luxury vinyl plank, we deliver quality craftsmanship.</p>
+                <p><strong class="text-brand-dark">Before & after transformations.</strong> We turn your vision into real-life results you'll love coming home to.</p>
+                <p><strong class="text-brand-dark">Proudly local.</strong> Serving Greenwood, Van Buren, Fort Smith &amp; the River Valley.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-brand-dark text-white py-10">
+    <div class="container mx-auto px-5 md:px-6">
+      <div class="max-w-6xl mx-auto">
+        <div class="flex flex-col items-center gap-5">
+          <a href="#"><img alt="Riverway Renovations LLC" class="h-[26px] w-auto brightness-0 invert" src="images/logo.webp"/></a>
+          <p class="text-center text-sm text-neutral-400">Bathroom Remodels · Flooring · Drywall · Decks · &amp; More</p>
+          <div class="flex gap-4">
+            <a href="tel:+17609209422" class="text-neutral-400 hover:text-brand-accent transition-colors" title="Call us">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+            </a>
+            <a href="https://www.facebook.com/riverwayreno/" target="_blank" rel="noopener noreferrer" class="text-neutral-400 hover:text-brand-accent transition-colors" title="Facebook">
+              <svg class="w-6 h-6" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+            </a>
+          </div>
+          <div class="border-t border-white/10 w-full pt-6">
+            <p class="text-center text-xs text-neutral-500">&copy; 2026 Riverway Renovations LLC. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <div id="menu-overlay" class="menu-overlay fixed inset-0 bg-black/50 z-[55] md:hidden" onclick="toggleMenu()"></div>
+
+  <script>
+    function toggleMenu() {
+      document.querySelector('.mobile-menu').classList.toggle('open');
+      document.getElementById('menu-overlay').classList.toggle('show');
+      document.body.style.overflow = document.body.style.overflow === 'hidden' ? '' : 'hidden';
+    }
+
+    document.addEventListener('DOMContentLoaded', function() {
+      const sliderInput = document.getElementById('slider-input');
+      const beforeImage = document.getElementById('before-image');
+      const sliderLine = document.getElementById('slider-line');
+      const beforeBadge = document.getElementById('before-badge');
+      const afterBadge = document.getElementById('after-badge');
+
+      if (sliderInput && beforeImage && sliderLine) {
+        sliderInput.addEventListener('input', function() {
+          const val = this.value;
+          beforeImage.style.clipPath = `polygon(0 0, ${val}% 0, ${val}% 100%, 0 100%)`;
+          sliderLine.style.left = `${val}%`;
+          beforeBadge.style.opacity = val < 15 ? val / 15 : 1;
+          afterBadge.style.opacity = val > 85 ? (100 - val) / 15 : 1;
+        });
+      }
+
+      const observerOptions = { threshold: 0.1, rootMargin: '0px 0px -50px 0px' };
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, observerOptions);
+      document.querySelectorAll('.fade-in, .fade-in-left, .fade-in-right, .scale-in').forEach(el => observer.observe(el));
+    });
+
+    (function() {
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+      const bar = document.getElementById('scroll-progress');
+      if (bar && !prefersReduced) {
+        let ticking = false;
+        const update = () => {
+          const h = document.documentElement;
+          const max = h.scrollHeight - h.clientHeight;
+          bar.style.transform = 'scaleX(' + (max > 0 ? h.scrollTop / max : 0) + ')';
+          ticking = false;
+        };
+        window.addEventListener('scroll', () => {
+          if (!ticking) { requestAnimationFrame(update); ticking = true; }
+        }, { passive: true });
+        update();
+      }
+
+      if (window.matchMedia('(hover: none) and (pointer: coarse)').matches && !prefersReduced) {
+        document.querySelectorAll('a[href^="tel:"], section a[target="_blank"]').forEach(el => {
+          el.classList.add('ripple-host');
+          el.addEventListener('pointerdown', function(e) {
+            const r = this.getBoundingClientRect();
+            const size = Math.max(r.width, r.height) * 1.2;
+            const ink = document.createElement('span');
+            ink.className = 'ripple-ink';
+            ink.style.width = ink.style.height = size + 'px';
+            ink.style.left = (e.clientX - r.left - size / 2) + 'px';
+            ink.style.top = (e.clientY - r.top - size / 2) + 'px';
+            this.appendChild(ink);
+            setTimeout(() => ink.remove(), 600);
+          });
+        });
+      }
+    })();
+
+    const galleryImages = [
+      'images/484518563_122161908650517541_1989731047840403086_n.webp',
+      'images/497955861_122173623530517541_7310577229702322175_n.webp',
+      'images/497667664_122173623440517541_899424470523941440_n.webp',
+      'images/512191276_122179714286517541_3346486011739906243_n.webp',
+      'images/506587085_122178068852517541_8847601492030341797_n.webp',
+      'images/517474291_122183330288517541_5762666779811058097_n.webp',
+      'images/518174055_122183330348517541_4428699353699268012_n.webp',
+      'images/517323995_122183330342517541_3327303678992938219_n.webp',
+      'images/517433133_122183330378517541_8723217847570184361_n.webp',
+      'images/516987748_122183330420517541_2909152158916848454_n.webp',
+      'images/526186782_122186384354517541_2194309253300721144_n.webp',
+      'images/526907154_122186384402517541_4161804909630152287_n.webp',
+      'images/525805658_122186384462517541_4979726051707809381_n.webp',
+      'images/533052666_122188280132517541_5305133078080957324_n.webp',
+      'images/581798871_122201070302517541_5615136332289330642_n.webp',
+      'images/656241775_122217182780517541_8114855467893400404_n.webp',
+      'images/634006672_122212904744517541_4573158646134356643_n.webp',
+      'images/727125179_122227020356517541_5248088356875857161_n.webp',
+      'images/heroo.webp',
+      'images/725227008_122227020410517541_8952593959727082309_n.webp',
+      'images/741021781_122229932474517541_1512122714078304922_n.webp',
+      'images/762677030_122231376026517541_2535491784193691441_n.webp',
+      'images/afteer.webp',
+      'images/dumbassingallery.webp',
+    ];
+
+    let currentIndex = 0;
+
+    function openLightbox(index) {
+      currentIndex = index;
+      const lightbox = document.getElementById('lightbox');
+      const img = document.getElementById('lightbox-img');
+      img.src = galleryImages[currentIndex];
+      lightbox.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox() {
+      document.getElementById('lightbox').classList.remove('active');
+      document.body.style.overflow = '';
+    }
+
+    function prevImage() {
+      currentIndex = (currentIndex - 1 + galleryImages.length) % galleryImages.length;
+      document.getElementById('lightbox-img').src = galleryImages[currentIndex];
+    }
+
+    function nextImage() {
+      currentIndex = (currentIndex + 1) % galleryImages.length;
+      document.getElementById('lightbox-img').src = galleryImages[currentIndex];
+    }
+
+    document.addEventListener('keydown', function(e) {
+      const lightbox = document.getElementById('lightbox');
+      if (!lightbox.classList.contains('active')) return;
+      if (e.key === 'Escape') closeLightbox();
+      if (e.key === 'ArrowLeft') prevImage();
+      if (e.key === 'ArrowRight') nextImage();
+    });
+  </script>
+
+  <div class="lightbox" id="lightbox" onclick="if(event.target===this)closeLightbox()">
+    <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+    <span class="lightbox-nav lightbox-prev" onclick="prevImage()">&#8249;</span>
+    <span class="lightbox-nav lightbox-next" onclick="nextImage()">&#8250;</span>
+    <img id="lightbox-img" alt="Riverway Renovations project" src=""/>
+  </div>
+</body>
+</html>
